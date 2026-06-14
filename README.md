@@ -29,7 +29,7 @@ Router Integration: MikroTik (MAC Address Whitelisting)
 1️⃣ Clone the Repository
 
 
-`cd Mpesa_Based-WiFi-Billing-System`
+`cd Hotspot-wifi-billing-System`
 
 
 
